@@ -25,7 +25,7 @@ PgBouncer-portti | 6432
 ## Suojausmuutokset
 Windows-palomuuriin luotiin saantö, joka sallii TCP-liikenteen porttiin 5432. Se tallennettiin nimella PostgreSQL sisaan tulevan liikente saantöihin ( Inbound rules).
 
-Paikallisen lahiverkon (192.168.196.x) koneiden liikennöinti  sallittiin lisäämällä `pg_hba.conf`­-tiedostoon seuraava asetus:
+Paikallisen lahiverkon (192.168.196.x) koneiden liikennöinti  sallittiin lisäämällä `pg_hba.conf` ­-tiedostoon seuraava asetus:
 
 # Allow connections from local network
 host    all		all		192.168.196.0/24	scram-sha-256
