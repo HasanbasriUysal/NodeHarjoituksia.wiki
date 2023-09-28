@@ -38,8 +38,10 @@ Määrittele, missä verkoissa yhteys sallitaan: 1. Kun kone on liitetty toimial
 
 Paikallisen lahiverkon (192.168.196.x) koneiden liikennöinti  sallittiin lisäämällä `pg_hba.conf` ­-tiedostoon seuraava asetus:
 
+```
 # Allow connections from local network
 host    all		all		192.168.196.0/24	scram-sha-256
+```
 Vanhemmissa versioissa saattaa olla tarpeen myös määritellä palvelin käyttämään kaikkia verkkokortteja. Tämä tehdään postgresql.conf-tiedostoon:
 ```
 #------------------------------------------------------------------------------
