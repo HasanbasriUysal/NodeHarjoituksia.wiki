@@ -40,3 +40,19 @@ Paikallisen lahiverkon (192.168.196.x) koneiden liikennöinti  sallittiin lisä�
 
 # Allow connections from local network
 host    all		all		192.168.196.0/24	scram-sha-256
+Vanhemmissa versioissa saattaa olla tarpeen myös määritellä palvelin käyttämään kaikkia verkkokortteja. Tämä tehdään postgresql.conf-tiedostoon:
+```
+#------------------------------------------------------------------------------
+# CONNECTIONS AND AUTHENTICATION
+#------------------------------------------------------------------------------
+
+# - Connection Settings -
+
+listen_addresses = '*'		# what IP address(es) to listen on;
+					# comma-separated list of addresses;
+					# defaults to 'localhost'; use '*' for all
+					# (change requires restart)
+port = 5432				# (change requires restart)
+max_connections = 100			# (change requires restart)
+#superuser_reserved_connections = 3	# (change requires restart)
+```
