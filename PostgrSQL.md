@@ -24,6 +24,17 @@ PgBouncer-portti | 6432
 
 ## Suojausmuutokset
 Windows-palomuuriin luotiin saantö, joka sallii TCP-liikenteen porttiin 5432. Se tallennettiin nimella PostgreSQL sisaan tulevan liikente saantöihin ( Inbound rules).
+![Screenshot 2023-09-28 115333](https://github.com/HasanbasriUysal/NodeHarjoituksia/assets/122529625/fa1d99e4-c9aa-4756-bbf6-0a5a802268cc)
+Valitse sisään tulevan liikenteen säännöt (1) ja luo uusi sääntö.
+
+Sääntö kannattaa tehdä portille, jolloin mikä tahansa sovellus voi käyttää tietokantapalvelimen TCP-porttia.
+
+![Screenshot 2023-09-28 115507](https://github.com/HasanbasriUysal/NodeHarjoituksia/assets/122529625/756a692d-aad8-4fcf-b719-7c52c670d92d)
+Oletusasennuksena tehty palvelin kuuntelee TCP-porttia 5432
+
+Salli yhteydet
+![Screenshot 2023-09-28 115623](https://github.com/HasanbasriUysal/NodeHarjoituksia/assets/122529625/b2989fd9-1269-4713-9012-766e66f68c8c)
+Määrittele, missä verkoissa yhteys sallitaan: 1. Kun kone on liitetty toimialueeseen, 2. yksityisissä verkoissa, kuten työryhmissä kotona tai työpaikalla, tai julkisissa verkoissa. Huomaa, että VMWarea käytettäessä saattaa käydä niin, että toimialueverkko (domain) voi muuttua yksityiseksi verkoksi (private) koneen sammuttamisen jälkeen. Tästä syystä kannattaa aina rastittaa vaihtoehdot 1 ja 2.
 
 Paikallisen lahiverkon (192.168.196.x) koneiden liikennöinti  sallittiin lisäämällä `pg_hba.conf` ­-tiedostoon seuraava asetus:
 
